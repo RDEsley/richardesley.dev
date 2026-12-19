@@ -14,6 +14,12 @@
 
 </div>
 
+<div align="center">
+<img src="docs/screenshots/home-desktop.png" width="720" alt="Página inicial do portfólio em desktop">
+&nbsp;
+<img src="docs/screenshots/home-mobile.png" width="170" alt="Página inicial do portfólio no celular">
+</div>
+
 ---
 
 ## O conceito
