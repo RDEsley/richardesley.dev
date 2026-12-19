@@ -99,8 +99,17 @@ Projeto pessoal e proprietário, publicado apenas para fins de portfólio e demo
 
 **© Richard Esley Silva Oliveira — todos os direitos reservados.**
 
+---
+
 <div align="center">
 
-[Portfólio](https://richardesley.dev/) · [GitHub](https://github.com/RDEsley) · [LinkedIn](https://www.linkedin.com/in/richardesley/)
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
+
+**Richard Oliveira**<br>
+Full Stack Developer · Fundador da [Fate Eight Tech](https://fateeight.com.br)
+
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfólio](https://richardesley.dev)
+
+<sub>Feito em Brasília, DF</sub>
 
 </div>
