@@ -24,9 +24,9 @@ const PROJETOS = [
   },
   {
     titulo: "Fate Light",
-    estado: "dev",
-    status: { pt: "Em Desenvolvimento", en: "In Development" },
-    statusDate: "2026.08.26",
+    estado: "live",
+    status: { pt: "Em funcionamento", en: "Live" },
+    statusDate: false,
     descricao: {
       pt: "Gestão financeira operacional para clientes, serviços, cobranças, despesas e domínios, com recorrência e isolamento por workspace.",
       en: "Operational financial management for clients, services, billing, expenses and domains, with recurrence and workspace isolation.",
