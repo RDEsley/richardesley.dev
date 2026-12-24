@@ -9,17 +9,17 @@
 const PROJETOS = [
   {
     titulo: "GMC (Granja Mult Core)",
-    estado: "dev",
-    status: { pt: "Em Desenvolvimento", en: "In Development" },
-    statusDate: "2026.08.26",
+    estado: "live",
+    status: { pt: "Em funcionamento", en: "Live" },
+    statusDate: false,
     descricao: {
-      pt: "Sistema completo para gestão de granjas, controle de insumos, produção e relatórios em Dashboard.",
-      en: "Complete farm management system: supply control, production tracking, and dashboard reporting.",
+      pt: "Gestão avícola do ovo comprado ao lote vendido: rastreabilidade por lote, estoque, vacinação, vendas e análise de custo e lucro. Projeto Integrador do CEUB, com equipe de 5 pessoas sob minha liderança técnica.",
+      en: "Poultry management from purchased egg to sold batch: batch traceability, inventory, vaccination, sales, cost and profit analysis. CEUB capstone project, built by a team of 5 under my technical lead.",
     },
     imagem: "assets/images/banner-gmc.webp",
     logo: "assets/images/logo-gmc.png",
-    tech: ["React", "TypeScript", "Supabase", "Dashboard"],
-    site: "https://gmc-granja-mult-core.vercel.app/",
+    tech: ["React", "TypeScript", "Material UI", "Node.js", "Express", "PostgreSQL"],
+    site: "https://app.granjamultcore.com.br/",
     repoPrivado: true, // código sob contrato — botão abre aviso de projeto privado
   },
   {
@@ -43,14 +43,14 @@ const PROJETOS = [
     status: { pt: "Em funcionamento", en: "Live" },
     statusDate: false,
     descricao: {
-      pt: "Treinos de core transformados em aventura, com XP, conquistas, rankings, herói personalizável e exploração automática.",
-      en: "Core workouts turned into an adventure with XP, achievements, rankings, a customizable hero and automatic exploration.",
+      pt: "App mobile-first de evolução pessoal gamificada: treinos, rotinas e alimentação viram XP, sequências e conquistas. Funciona offline, envia notificações push e tem apps Android e iOS via Capacitor.",
+      en: "Mobile-first gamified personal growth app: workouts, routines and meals turn into XP, streaks and achievements. Works offline, sends push notifications and builds for Android and iOS with Capacitor.",
     },
     imagem: "assets/images/banner-evolyn.webp",
     logo: "assets/images/evolyn-logo.png",
-    tech: ["React 19", "TypeScript", "Vite", "Tailwind CSS", "Express", "Supabase"],
+    tech: ["React 19", "TypeScript", "Vite", "Express", "PostgreSQL", "Capacitor"],
     site: "https://evolyn-core-quest.vercel.app",
-    repoPrivado: true,
+    repo: "https://github.com/RDEsley/Evolyn-Core-Quest",
   },
   {
     titulo: "Insta Analytics",
@@ -97,7 +97,7 @@ const PROJETOS = [
     logoEstilo: "square",
     tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "LocalStorage"],
     site: "https://relatorio-ccb-brasilia-xi.vercel.app",
-    repo: "https://github.com/RDEsley/Relatorio-CCB-Brasilia",
+    repo: "https://github.com/RDEsley/Casas-de-Oracao",
   },
   {
     titulo: "WhatsApp - App Android",
