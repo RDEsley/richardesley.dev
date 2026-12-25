@@ -13,8 +13,8 @@ const PROJETOS = [
     status: { pt: "Em funcionamento", en: "Live" },
     statusDate: false,
     descricao: {
-      pt: "Gestão avícola do ovo comprado ao lote vendido: rastreabilidade por lote, estoque, vacinação, vendas e análise de custo e lucro. Projeto Integrador do CEUB, com equipe de 5 pessoas sob minha liderança técnica.",
-      en: "Poultry management from purchased egg to sold batch: batch traceability, inventory, vaccination, sales, cost and profit analysis. CEUB capstone project, built by a team of 5 under my technical lead.",
+      pt: "Gestão avícola do ovo comprado ao lote vendido: rastreabilidade por lote, estoque, vacinação, vendas e análise de custo e lucro. Projeto Integrador do CEUB, com equipe de 5 pessoas sob minha liderança técnica. Vencedor do Prêmio Projeto Destaque 2/2026 do UniCEUB, categoria Inovação.",
+      en: "Poultry management from purchased egg to sold batch: batch traceability, inventory, vaccination, sales, cost and profit analysis. CEUB capstone project, built by a team of 5 under my technical lead. Winner of the UniCEUB Featured Project Award (2/2026) in Innovation.",
     },
     imagem: "assets/images/banner-gmc.webp",
     logo: "assets/images/logo-gmc.png",
