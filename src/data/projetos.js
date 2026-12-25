@@ -69,22 +69,6 @@ const PROJETOS = [
     repo: "https://github.com/RDEsley/DecideYou",
   },
   {
-    titulo: "Sippy",
-    estado: "live",
-    status: { pt: "Em funcionamento", en: "Live" },
-    statusDate: false,
-    descricao: {
-      pt: "App desktop open source para Windows que lembra de beber água com mascotes animados na tela. Atualização automática assinada e releases geradas pelo GitHub Actions com atestado de procedência.",
-      en: "Open source Windows desktop app that reminds you to drink water with animated on-screen pets. Signed automatic updates and releases built by GitHub Actions with provenance attestation.",
-    },
-    imagem: "assets/images/banner-sippy.webp",
-    logo: "assets/images/sippy-logo.webp",
-    logoEstilo: "square",
-    tech: ["TypeScript", "Tauri", "PixiJS", "Vitest", "GitHub Actions"],
-    site: "https://rdesley.github.io/Sippy/",
-    repo: "https://github.com/RDEsley/Sippy",
-  },
-  {
     titulo: "Insta Analytics",
     estado: "done",
     status: { pt: "Finalizado", en: "Completed" },
