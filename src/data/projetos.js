@@ -112,7 +112,7 @@ const PROJETOS = [
     logo: "assets/images/ccb-brasilia-logo.webp",
     logoEstilo: "square",
     tech: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "LocalStorage"],
-    site: "https://casas-de-oracao.vercel.app",
+    site: "https://casasdeoracao.com.br",
     repo: "https://github.com/RDEsley/Casas-de-Oracao",
   },
   {
