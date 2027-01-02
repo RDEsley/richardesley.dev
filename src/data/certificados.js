@@ -6,6 +6,12 @@
 const CERTIFICADOS = [
   // Certificados Prioritários
   {
+    nome: "Curso de Python 3 do básico ao avançado - com projetos reais",
+    instituicao: "Udemy",
+    ano: 2026,
+    url: "src/pdfs/Richard Esley Silva Oliveira - Curso Python 3 do básico ao avançado.pdf",
+  },
+  {
     nome: "Introdução a Ciência de Dados",
     instituicao: "Cisco Networking Academy",
     ano: 2026,
