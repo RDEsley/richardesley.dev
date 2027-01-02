@@ -400,3 +400,5 @@ FodyWeavers.xsd
 
 # Agents
 AGENTS.md
+CLAUDE.md
+.claude/
